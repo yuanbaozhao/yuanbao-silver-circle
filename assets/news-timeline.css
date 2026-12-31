@@ -312,3 +312,4 @@
   .timeline-node *,.timeline-read,.timeline-toolbar button { transition: none!important; }
   .timeline-detail.is-changing * { animation: none!important; }
 }
+.timeline-jump { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px; }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在元宝的银发圈检索资讯、人物专访、研究报告、公司案例和百科词条。">
+  <meta name="robots" content="noindex,follow">
+  <title>站内搜索｜元宝的银发圈</title>
+  <link rel="stylesheet" href="assets/site-shell.css">
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:var(--yb-bg);color:var(--yb-ink);font-family:var(--yb-sans);line-height:1.7}
+    .search-main{width:min(100% - 40px,900px);margin:45px auto 80px;min-height:52vh}
+    .search-main h1{font:700 clamp(2rem,5vw,3.4rem)/1.2 var(--yb-serif);margin:0 0 12px}
+    .search-main h2{font:700 1.2rem var(--yb-serif);margin:26px 0 8px}
+    .search-main .intro{color:var(--yb-ink2);margin:0 0 24px}
+    .search-hot{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 30px}
+    .search-hot a,.result-list a{color:var(--yb-green);text-decoration:underline;text-underline-offset:3px}
+    .result-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+    .result-list li{padding:18px;background:var(--yb-paper);border:1px solid var(--yb-line);overflow-wrap:anywhere}
+    .result-list h3{font:700 1.1rem/1.4 var(--yb-serif);margin:0 0 6px}
+    .result-list p{margin:0;color:var(--yb-ink2);font-size:.95rem}
+    .result-list small{color:var(--yb-muted);display:block;margin-top:8px}
+    #search-more{padding:12px 20px;margin-top:15px;background:var(--yb-green);color:white;border:0;font:inherit;cursor:pointer}
+    @media(max-width:620px){.search-main{width:calc(100% - 28px);margin:30px auto 55px}.result-list li{padding:15px}}
+  </style>
+</head>
+<body data-page="search" data-title="站内搜索" data-updated="2026-12-31">
+<header><nav aria-label="主导航"><a href="index.html">首页</a> · <a href="news.html">最新观察</a> · <a href="reports.html">研究资料</a> · <a href="services.html#contact">合作联系</a></nav></header>
+<main class="search-main">
+  <h1>搜索银发经济资料</h1>
+  <p class="intro">查找本站已发布的资讯、行业研究、企业档案、人物访谈与百科词条。搜索在本机浏览器完成，不发送你的关键词给第三方。</p>
+  <form class="yb-search-form" action="search.html" method="get" role="search">
+    <label class="yb-sr-only" for="query">搜索关键词</label>
+    <input id="query" name="q" type="search" placeholder="输入关键词，例如：长护险、泰康之家" required autocomplete="off">
+    <button type="submit">搜索</button>
+  </form>
+  <div class="search-hot" aria-label="推荐关键词"><span>试试搜索：</span><a href="search.html?q=长护险">长护险</a><a href="search.html?q=旅居养老">旅居养老</a><a href="search.html?q=养老机器人">养老机器人</a><a href="search.html?q=泰康之家">泰康之家</a></div>
+  <h2 id="search-status" role="status" aria-live="polite">输入关键词开始搜索</h2>
+  <ol class="result-list" id="search-results"></ol>
+  <button id="search-more" type="button" hidden>查看更多结果</button>
+  <noscript><p>请启用 JavaScript 使用全文检索，或直接查看<a href="news.html">资讯</a>、<a href="reports.html">研究报告</a>及<a href="wiki.html">银发百科</a>。</p></noscript>
+</main>
+<script src="assets/site-shell.js"></script>
+<script src="assets/site-search.js" defer></script>
+</body>
+</html>
